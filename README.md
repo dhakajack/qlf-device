@@ -1,0 +1,1 @@
+Repurpose the guts of an old keyboard and create this simple foot switch to send individual keystrokes to a PC. I use it to call CQ during radio contests, taking some of the repetitive load away from my hands.
